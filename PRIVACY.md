@@ -2,7 +2,7 @@
 
 Last updated: 30 December 2026. Publisher: Muhammad Usama Alam, trading as SkillsStudio.
 
-This policy covers Resume Tailor, Interview Prep, Invoice Chaser and Listing Pack for Etsy Sellers. Each is a set of written instructions for an AI assistant. The plugins contain no code; the downloadable `.skill` files also include a Python script that checks the output. There is no server, tracking or analytics.
+This policy covers Resume Tailor, Honest Interview Prep, Invoice Chaser and Listing Pack for Etsy Sellers. Each is a set of written instructions for an AI assistant. The plugins contain no code; the downloadable `.skill` files also include a Python script that checks the output. There is no server, tracking or analytics.
 
 - **What we collect:** nothing. SkillsStudio does not receive your resume, job adverts, product notes, invoices, client details or the documents you create.
 - **What the scripts in the `.skill` files do:** they read the files you give them and print what to check. They make no network requests.

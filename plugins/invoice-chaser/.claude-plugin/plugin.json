@@ -1,8 +1,10 @@
 {
   "name": "invoice-chaser",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Payment reminders that fit how late each invoice is, with amounts and dates from your own list.",
   "author": {
     "name": "Muhammad Usama Alam"
-  }
+  },
+  "privacyPolicyUrl": "https://github.com/usamaalam01/skillsstudio-tools/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/usamaalam01/skillsstudio-tools/blob/main/TERMS.md"
 }

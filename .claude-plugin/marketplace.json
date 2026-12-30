@@ -21,7 +21,7 @@
       "description": "Payment reminders that fit how late each invoice is, with amounts and dates from your own list."
     },
     {
-      "name": "interview-prep",
+      "name": "honest-interview-prep",
       "source": "./plugins/interview-prep",
       "description": "Likely interview questions from your resume and the job advert, with answers from your real experience."
     }
