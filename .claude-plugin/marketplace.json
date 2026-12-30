@@ -3,7 +3,7 @@
   "owner": {
     "name": "SkillsStudio"
   },
-  "description": "Free skills from SkillsStudio: tailor a resume, and write Etsy listings.",
+  "description": "Free skills from SkillsStudio: tailor a resume, prepare for an interview, chase invoices and write Etsy listings.",
   "plugins": [
     {
       "name": "resume-tailor",
@@ -14,6 +14,16 @@
       "name": "etsy-listing-pack",
       "source": "./plugins/etsy-listing-pack",
       "description": "Write Etsy titles, descriptions, tags and materials within Etsy's limits, sticking to your notes."
+    },
+    {
+      "name": "invoice-chaser",
+      "source": "./plugins/invoice-chaser",
+      "description": "Payment reminders that fit how late each invoice is, with amounts and dates from your own list."
+    },
+    {
+      "name": "interview-prep",
+      "source": "./plugins/interview-prep",
+      "description": "Likely interview questions from your resume and the job advert, with answers from your real experience."
     }
   ]
 }
