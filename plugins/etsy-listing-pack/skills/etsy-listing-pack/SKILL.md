@@ -1,6 +1,6 @@
 ---
 name: etsy-listing-pack
-description: Write Etsy titles, descriptions, tags and materials for one product or a whole product list, save them as a spreadsheet, and check them against Etsy's length and character limits and the seller's own notes. Use this whenever someone wants Etsy listings written, rewritten, improved or checked, asks for Etsy tags or titles, or has products to list on Etsy, even for a single item.
+description: Write Etsy titles, descriptions, tags and materials for one product or a whole product list, save them as a spreadsheet, within Etsy's length and character limits and limited to what the seller's notes say. Use this whenever someone wants Etsy listings written, rewritten, improved or checked, asks for Etsy tags or titles, or has products to list on Etsy, even for a single item.
 ---
 
 # Write Etsy listings
@@ -9,7 +9,7 @@ The seller is responsible for every word: a wrong material or a health claim can
 
 ## Before writing
 
-You need the product list: names and notes, with price and quantity if they have them. Any form will do. Save it as `products.csv` with an `sku` column (make up `P01`, `P02` and so on if there are none), `price` and `quantity` columns under those names if known, and the seller's notes unchanged in the other columns, so the check can compare against them. Put quotes round any value that contains a comma, here and in `listings.csv`.
+You need the product list: names and notes, with price and quantity if they have them. Any form will do. Give each product an SKU (`P01`, `P02` and so on if there are none).
 
 ## Writing each listing
 
@@ -28,13 +28,15 @@ Say only what the notes support. Don't invent sizes, care instructions, shipping
 
 ## Save and check
 
-Save `listings.csv` (UTF-8) with the columns `SKU, TITLE, DESCRIPTION, TAGS, MATERIALS, PRICE, QUANTITY`, tags and materials separated by commas. Then run the check. The script is in this skill's `scripts/` folder and needs only Python 3.8 or later; run it from the folder that holds the files, giving the full path to the script (use `python3` or `py` if `python` isn't found):
+Save `listings.csv` (UTF-8) with the columns `SKU, TITLE, DESCRIPTION, TAGS, MATERIALS, PRICE, QUANTITY`, tags and materials separated by commas. Put quotes round any value that contains a comma.
 
-```
-python scripts/check_listings.py listings.csv --source products.csv
-```
+Then go through the saved file, one listing at a time. If you can run code, count with it rather than by eye.
 
-Fix everything under FIX. Read each line under CHECK: change the wording if the notes don't support it, keep it if they do. Run it again after changes. If you can't run scripts, check the limits by hand and say that you did.
+- **Limits:** title at most 140 characters, each of `% : & +` once; at most 13 tags, each at most 20 characters, none repeated.
+- **Against the notes:** every material and every claim, such as organic, handmade, vintage, solid, sterling or waterproof, is in that product's notes.
+- **Plated and faux:** read every tag on its own, since a buyer sees it that way. A tag saying gold or silver about a plated item also says plated, and one saying leather about PU also says vegan or faux.
+- **Risky words:** no health claims and no one else's brand or character names.
+- **Figures:** price and quantity are as given.
 
 ## Hand over
 

@@ -1,7 +1,7 @@
 {
   "name": "resume-tailor",
   "version": "1.0.0",
-  "description": "Tailor a resume to a job advert without inventing experience, with a check for new claims.",
+  "description": "Tailor a resume to a job advert without inventing experience, then compare it with the original.",
   "author": {
     "name": "Muhammad Usama Alam"
   }

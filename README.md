@@ -15,6 +15,8 @@ Free Claude skills from SkillsStudio.
 ```
 **Claude app:** download a `.skill` file from this page's file list and upload it in your skill settings.
 
+The `.skill` downloads also include a small Python script that checks the result. The plugins contain instructions only.
+
 ## Good to know
 These are drafting aids. Read everything before you send or publish it. "Etsy" is a trademark of Etsy, Inc., which does not make or endorse these skills.
 

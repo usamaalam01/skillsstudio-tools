@@ -1,7 +1,7 @@
 {
   "name": "etsy-listing-pack",
   "version": "1.0.0",
-  "description": "Write Etsy titles, descriptions, tags and materials, checked against Etsy's limits and your notes.",
+  "description": "Write Etsy titles, descriptions, tags and materials within Etsy's limits, sticking to your notes.",
   "author": {
     "name": "Muhammad Usama Alam"
   }

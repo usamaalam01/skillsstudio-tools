@@ -8,12 +8,12 @@
     {
       "name": "resume-tailor",
       "source": "./plugins/resume-tailor",
-      "description": "Tailor a resume to a job advert without inventing experience, with a check for new claims."
+      "description": "Tailor a resume to a job advert without inventing experience, then compare it with the original."
     },
     {
       "name": "etsy-listing-pack",
       "source": "./plugins/etsy-listing-pack",
-      "description": "Write Etsy titles, descriptions, tags and materials, checked against Etsy's limits and your notes."
+      "description": "Write Etsy titles, descriptions, tags and materials within Etsy's limits, sticking to your notes."
     }
   ]
 }

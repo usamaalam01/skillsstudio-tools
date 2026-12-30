@@ -1,6 +1,6 @@
 ---
 name: resume-tailor
-description: Tailor a resume or CV to a particular job advert without claiming anything the person hasn't done, then check the result against the original for new numbers, changed dates and inflated wording. Use this whenever someone wants their resume or CV adapted, rewritten, strengthened or made ATS-friendly for a job, role or application, or pastes a job advert alongside their experience, even if they don't say "tailor".
+description: Tailor a resume or CV to a particular job advert without claiming anything the person hasn't done, then compare the result line by line with the original for new numbers, changed dates and inflated wording. Use this whenever someone wants their resume or CV adapted, rewritten, strengthened or made ATS-friendly for a job, role or application, or pastes a job advert alongside their experience, even if they don't say "tailor".
 ---
 
 # Tailor a resume to a job
@@ -9,11 +9,11 @@ The resume goes to an employer under the person's own name, and they have to sta
 
 ## Before writing
 
-You need their resume and the job advert. Ask for whichever is missing. Save the resume's full text, unchanged, as `original.txt`, whatever format it came in, so their own file is never edited. Save a pasted advert as `job.txt`.
+You need their resume and the job advert. Ask for whichever is missing. Don't edit their own file.
 
 ## Writing it
 
-- **Use their facts.** Everything in the tailored version comes from their resume or from something they told you in this conversation. If they tell you something new, add their words to `original.txt` so it can be checked.
+- **Use their facts.** Everything in the tailored version comes from their resume or from something they told you in this conversation. If they tell you something new, treat their words as part of the original.
 - **Keep job titles, employers and dates exactly as they are.** A background check compares them.
 - **Keep their level.** "Helped with" does not become "led". "The team cut load time" does not become "I cut load time". A course is not work experience. A related tool is not the tool asked for.
 - **Use the advert's words only where they are true.** Screening software matches words, so say "PostgreSQL" rather than "SQL databases" if PostgreSQL is what they used. Don't add a term they can't back up, including in hedged forms like "exposure to" or "expanding into".
@@ -24,15 +24,15 @@ Save the result as `resume-tailored.docx` if you can make one, otherwise `resume
 
 ## Check it
 
-The script is in this skill's `scripts/` folder and needs only Python 3.8 or later. Run it from the folder that holds the user's files, giving the full path to the script (use `python3` or `py` if `python` isn't found). Give `--keep` once for every job title and employer, copied from the original. Check the file they will send: the `.docx` if you made one.
+Before handing over, open the original again and compare the finished file with it line by line. Writing from memory is how claims grow, so reread, don't recall. Look for:
 
-```
-python scripts/check_resume.py original.txt resume-tailored.docx --job job.txt --keep "Software Developer" --keep "Brightcart"
-```
+- **Numbers:** every figure and count, including "years of experience", is in the original. Add up the dated jobs yourself before stating a total.
+- **Dates, titles and employers:** identical to the original.
+- **Level:** no "led", "designed", "mentored", "managed", "senior", "expert" or "optimised" unless the original supports it.
+- **Borrowed words:** every term you took from the advert names something they have actually done.
+- **Joined facts:** two true statements combined into one bullet don't now claim a third thing.
 
-Go through every line it lists. Either fix the resume, or confirm the original supports it in different words and leave it. Run it again after changes. It only sees new numbers, dates and words, so also reread each bullet beside the original yourself: a sentence built from old words can still claim more.
-
-If you can't run scripts, do the same comparison by hand and say that you did.
+Fix what you find and compare again.
 
 ## Hand over
 
