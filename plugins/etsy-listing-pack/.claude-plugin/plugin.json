@@ -4,5 +4,8 @@
   "description": "Write Etsy titles, descriptions, tags and materials within Etsy's limits, sticking to your notes.",
   "author": {
     "name": "Muhammad Usama Alam"
-  }
+  },
+  "displayName": "Etsy Listing Pack by Muhammad Usama Alam",
+  "privacyPolicyUrl": "https://github.com/usamaalam01/skillsstudio-tools/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/usamaalam01/skillsstudio-tools/blob/main/TERMS.md"
 }

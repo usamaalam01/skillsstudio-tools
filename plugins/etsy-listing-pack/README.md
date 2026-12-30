@@ -2,6 +2,8 @@
 
 Turn your product notes into titles, descriptions, tags and materials in one spreadsheet.
 
+Unofficial: made by Muhammad Usama Alam, not by Etsy.
+
 ## What you get
 - A spreadsheet with a title, description, up to 13 tags and materials for each product
 - Titles, tags and materials written to Etsy's limits
