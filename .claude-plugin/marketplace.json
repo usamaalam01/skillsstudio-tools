@@ -1,0 +1,19 @@
+{
+  "name": "skillsstudio-tools",
+  "owner": {
+    "name": "SkillsStudio"
+  },
+  "description": "Free skills from SkillsStudio: tailor a resume, and write Etsy listings.",
+  "plugins": [
+    {
+      "name": "resume-tailor",
+      "source": "./plugins/resume-tailor",
+      "description": "Tailor a resume to a job advert without inventing experience, with a check for new claims."
+    },
+    {
+      "name": "etsy-listing-pack",
+      "source": "./plugins/etsy-listing-pack",
+      "description": "Write Etsy titles, descriptions, tags and materials, checked against Etsy's limits and your notes."
+    }
+  ]
+}
